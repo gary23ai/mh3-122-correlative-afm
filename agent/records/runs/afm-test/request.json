@@ -1,0 +1,86 @@
+{
+ "task": "afm",
+ "cases": [
+  [
+   "brass",
+   [
+    0.07,
+    0.11
+   ]
+  ],
+  [
+   "polymer",
+   [
+    -0.11,
+    -0.08
+   ]
+  ],
+  [
+   "wire",
+   [
+    -0.11,
+    -0.08
+   ]
+  ],
+  [
+   "polymer_broad",
+   [
+    0.07,
+    0.11
+   ]
+  ],
+  [
+   "polymer",
+   [
+    0.07,
+    0.11
+   ]
+  ],
+  [
+   "wire",
+   [
+    0.07,
+    0.11
+   ]
+  ],
+  [
+   "polymer_broad",
+   [
+    -0.11,
+    -0.08
+   ]
+  ],
+  [
+   "brass",
+   [
+    -0.11,
+    -0.08
+   ]
+  ]
+ ],
+ "arms": [
+  "survey",
+  "matrixGP",
+  "rule",
+  "joint"
+ ],
+ "steps": [
+  4,
+  6,
+  8,
+  10,
+  13,
+  16
+ ],
+ "blind": true,
+ "context": true,
+ "turns": {
+  "4": "claude",
+  "6": "codex",
+  "8": "claude",
+  "10": "codex",
+  "13": "claude",
+  "16": "codex"
+ },
+ "guide": "Refined joint policy. Default to G early. The GP usually works even with z below 6. Never infer a top-five hit. sinceBest counts consecutive lower measurements, lastPolicies are executed letters. zTrend contains recent alignment scores. If stuck for 3 or more steps and measured relief is weak recently, break out with high-survey P or V. Prefer P over V when P is clearly ahead on both survey and GP, avoid blind exploration if registration just updated. Avoid N unless a coherent strong cluster exists. Choose based on patterns in the measured values."
+}

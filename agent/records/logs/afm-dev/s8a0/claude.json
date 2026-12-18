@@ -1,0 +1,16 @@
+{
+ "utc": "2026-12-18T00:24:26+00:00",
+ "provider": "claude",
+ "model": [
+  "claude-opus-5-5"
+ ],
+ "seconds": 8.05,
+ "usage": {
+  "input_tokens": 2,
+  "output_tokens": 79
+ },
+ "request": "You are an online decision policy for local scientific replays only. No tools, file access, web, code execution or real instruments. Use only this supplied state. Choose the next AFM tile to find three of the five highest relief regions as early as possible within 20 paid scans. Ranking is hidden. Each case is a different episode. Observations are [tile index,measured relief], coordinates are 10x10 row-major, 0..99. z is alignment peak score; z>=6 supports realignment. Each option = [index, survey percentile, GP rank estimate, GP uncertainty, nearest distance to paid tile, closest paid relief relative to best measured]. G is highest GP residual-corrected rank, P the highest survey rank, U a bonus for uncertainty, N high-ranked near a strong measured neighbor, V the best diversified candidate. Duplicate tile options are omitted. Maximize absolute relief. Use agreement, measured history, spatial continuity and risk of over-exploiting local errors. Pick one letter per case. Only the selected tile will be acquired, then coordinates and ranks recomputed.\n\nCurrent step 8. Cases:\n{\"0\":{\"history\":[[92,0.04618],[90,0.04838],[91,0.03474],[80,0.0698],[71,0.06976],[62,0.0111],[81,0.0481]],\"z\":4.03,\"actions\":{\"G\":[70,0.818,0.962,0.182,1.0,1.0],\"P\":[96,0.97,0.953,0.28,4.0,0.662]}},\"1\":{\"history\":[[38,0.20327],[47,0.11516],[23,0.22683],[22,0.32474],[33,0.21869],[34,0.05686],[12,0.3161]],\"z\":6.5,\"actions\":{\"G\":[39,0.96,0.957,0.205,1.0,0.626],\"P\":[24,0.97,0.935,0.18,1.0,0.698],\"V\":[76,0.929,0.928,0.274,3.162,0.355]}},\"2\":{\"history\":[[17,0.01759],[98,0.02068],[7,0.04735],[88,0.03863],[90,0.01555],[78,0.03326],[87,0.07846]],\"z\":5.03,\"actions\":{\"G\":[76,0.96,1.002,0.221,1.414,1.0],\"P\":[58,0.97,0.933,0.253,2.0,0.424],\"N\":[86,0.909,0.991,0.202,1.0,1.0]}},\"3\":{\"history\":[[16,0.02458],[6,0.07291],[5,0.10613],[15,0.13447],[24,0.10547],[14,0.06799],[25,0.01469]],\"z\":6.99,\"actions\":{\"G\":[4,0.939,0.915,0.169,1.0,0.789],\"U\":[48,0.909,0.908,0.281,3.606,0.183]}},\"4\":{\"history\":[[17,0.01759],[8,0.00607],[78,0.03326],[79,0.08595],[89,0.08748],[98,0.02068],[39,0.01155]],\"z\":4.47,\"actions\":{\"G\":[26,0.949,0.885,0.227,1.414,0.201],\"P\":[18,0.96,0.824,0.158,1.0,0.201]}}}\nReturn only compact JSON {\"choices\":{\"id\":\"letter\",...},\"note\":\"single short policy summary in English\"}. Keys must be the exact case IDs. One single allowed uppercase letter per case. Include every ID. No markdown or tool use.",
+ "request_sha256": "5dc001d53fba52ab1f23fabb8d22c1855d8e3a2ca41eadf4e60bf14eeb8678e6",
+ "answer": "{\"choices\":{\"0\":\"P\",\"1\":\"G\",\"2\":\"G\",\"3\":\"G\",\"4\":\"G\"},\"note\":\"Prefer high GP-rank tiles with survey agreement; diversify away from low-relief clusters when local history is weak.\"}",
+ "answer_sha256": "e735bea34d34d07083689823702c6a291190886f3cb3ced2004e1e1a0956aa57"
+}

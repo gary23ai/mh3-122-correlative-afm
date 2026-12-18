@@ -1,0 +1,26 @@
+{
+  "brass": {
+    "n": 81,
+    "height_r": 0.5256688945602324,
+    "relief_spearman": 0.7116757000903342,
+    "agreement": 0.5432098765432098
+  },
+  "polymer": {
+    "n": 100,
+    "height_r": 0.3304679159042981,
+    "relief_spearman": 0.7085268526852685,
+    "agreement": 0.7
+  },
+  "polymer_broad": {
+    "n": 90,
+    "height_r": 0.34645654502426076,
+    "relief_spearman": 0.7167880808330245,
+    "agreement": 0.5222222222222223
+  },
+  "wire": {
+    "n": 100,
+    "height_r": null,
+    "relief_spearman": 0.8089408940894088,
+    "agreement": 0.73
+  }
+}

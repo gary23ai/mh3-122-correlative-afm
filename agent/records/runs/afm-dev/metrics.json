@@ -1,0 +1,278 @@
+{
+ "claude": {
+  "n": 5,
+  "calls_for_actions": 29,
+  "actions": {
+   "G": 18,
+   "P": 5,
+   "N": 4,
+   "V": 1,
+   "U": 1
+  },
+  "changed": 11,
+  "success": 5,
+  "by10": 4,
+  "cost21": 44,
+  "hits10": 18,
+  "hits20": 21,
+  "by_case": [
+   [
+    "polymer_broad",
+    [
+     0,
+     0
+    ],
+    5
+   ],
+   [
+    "wire",
+    [
+     0,
+     0
+    ],
+    5
+   ],
+   [
+    "polymer",
+    [
+     0,
+     0
+    ],
+    10
+   ],
+   [
+    "brass",
+    [
+     0,
+     0
+    ],
+    4
+   ],
+   [
+    "polymer",
+    [
+     0,
+     -0.15
+    ],
+    20
+   ]
+  ]
+ },
+ "codex": {
+  "n": 5,
+  "calls_for_actions": 30,
+  "actions": {
+   "P": 8,
+   "G": 18,
+   "N": 3,
+   "V": 1
+  },
+  "changed": 12,
+  "success": 4,
+  "by10": 3,
+  "cost21": 47,
+  "hits10": 17,
+  "hits20": 20,
+  "by_case": [
+   [
+    "polymer_broad",
+    [
+     0,
+     0
+    ],
+    6
+   ],
+   [
+    "wire",
+    [
+     0,
+     0
+    ],
+    5
+   ],
+   [
+    "polymer",
+    [
+     0,
+     0
+    ],
+    11
+   ],
+   [
+    "brass",
+    [
+     0,
+     0
+    ],
+    4
+   ],
+   [
+    "polymer",
+    [
+     0,
+     -0.15
+    ],
+    null
+   ]
+  ]
+ },
+ "matrixGP": {
+  "n": 5,
+  "calls_for_actions": 0,
+  "actions": {},
+  "changed": 0,
+  "success": 4,
+  "by10": 4,
+  "cost21": 45,
+  "hits10": 18,
+  "hits20": 20,
+  "by_case": [
+   [
+    "polymer_broad",
+    [
+     0,
+     0
+    ],
+    5
+   ],
+   [
+    "wire",
+    [
+     0,
+     0
+    ],
+    5
+   ],
+   [
+    "polymer",
+    [
+     0,
+     0
+    ],
+    10
+   ],
+   [
+    "brass",
+    [
+     0,
+     0
+    ],
+    4
+   ],
+   [
+    "polymer",
+    [
+     0,
+     -0.15
+    ],
+    null
+   ]
+  ]
+ },
+ "rule": {
+  "n": 5,
+  "calls_for_actions": 0,
+  "actions": {},
+  "changed": 0,
+  "success": 5,
+  "by10": 4,
+  "cost21": 42,
+  "hits10": 18,
+  "hits20": 22,
+  "by_case": [
+   [
+    "polymer_broad",
+    [
+     0,
+     0
+    ],
+    5
+   ],
+   [
+    "wire",
+    [
+     0,
+     0
+    ],
+    5
+   ],
+   [
+    "polymer",
+    [
+     0,
+     0
+    ],
+    10
+   ],
+   [
+    "brass",
+    [
+     0,
+     0
+    ],
+    4
+   ],
+   [
+    "polymer",
+    [
+     0,
+     -0.15
+    ],
+    18
+   ]
+  ]
+ },
+ "survey": {
+  "n": 5,
+  "calls_for_actions": 0,
+  "actions": {},
+  "changed": 0,
+  "success": 5,
+  "by10": 3,
+  "cost21": 49,
+  "hits10": 14,
+  "hits20": 21,
+  "by_case": [
+   [
+    "polymer_broad",
+    [
+     0,
+     0
+    ],
+    7
+   ],
+   [
+    "wire",
+    [
+     0,
+     0
+    ],
+    5
+   ],
+   [
+    "polymer",
+    [
+     0,
+     0
+    ],
+    14
+   ],
+   [
+    "brass",
+    [
+     0,
+     0
+    ],
+    4
+   ],
+   [
+    "polymer",
+    [
+     0,
+     -0.15
+    ],
+    19
+   ]
+  ]
+ }
+}

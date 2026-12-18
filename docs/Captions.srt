@@ -1,0 +1,96 @@
+1
+00:00:01,250 --> 00:00:04,917
+Imagine you can measure just twenty tiles out of a hundred.
+
+2
+00:00:05,208 --> 00:00:07,208
+Which ones would you choose?
+
+3
+00:00:07,500 --> 00:00:12,167
+We gave that decision to a language agent, one measurement at a time.
+
+4
+00:00:13,292 --> 00:00:17,750
+An electron microscope gives us a fast survey of the surface.
+
+5
+00:00:18,042 --> 00:00:22,875
+A bright region can reflect a change in material, or a change in height.
+
+6
+00:00:23,167 --> 00:00:26,917
+We need an atomic force microscope to check the relief.
+
+7
+00:00:28,000 --> 00:00:30,458
+Each new tile gives us two clues.
+
+8
+00:00:30,750 --> 00:00:36,000
+Its edges help align the survey, and its height tells us where the ranking went wrong.
+
+9
+00:00:36,292 --> 00:00:40,958
+A Gaussian process uses those errors to propose the next tile.
+
+10
+00:00:42,083 --> 00:00:47,375
+At six checkpoints, Claude Code and Codex alternate when the proposals differ.
+
+11
+00:00:47,667 --> 00:00:52,500
+They see earlier measurements, candidate scores and alignment confidence.
+
+12
+00:00:52,792 --> 00:00:55,542
+Only the selected tile is revealed.
+
+13
+00:00:56,625 --> 00:00:59,833
+Watch the replay on superconducting wire.
+
+14
+00:01:00,125 --> 00:01:07,042
+At query eight, Claude Code chooses tile forty-six
+over the model's first choice, tile thirty-five.
+
+15
+00:01:07,333 --> 00:01:10,792
+At query ten, Codex picks tile twenty-three.
+
+16
+00:01:11,917 --> 00:01:15,875
+Our target was to find three of the five roughest tiles.
+
+17
+00:01:16,167 --> 00:01:20,250
+On wire, the agent reached that target one query earlier.
+
+18
+00:01:20,542 --> 00:01:25,083
+On fine polymer, it found only two. The baseline found three.
+
+19
+00:01:26,167 --> 00:01:30,083
+We tested eight new starting positions across four fields.
+
+20
+00:01:30,375 --> 00:01:35,750
+The agent succeeded seven times. The Gaussian process succeeded every time.
+
+21
+00:01:36,042 --> 00:01:41,208
+A simple switching rule matched the agent's third-hit results on all eight starts.
+
+22
+00:01:42,333 --> 00:01:45,875
+The agent changed fifteen of forty-six decisions.
+
+23
+00:01:46,167 --> 00:01:50,417
+We kept the Gaussian process as the default for these specimens.
+
+24
+00:01:50,708 --> 00:01:55,917
+The replay lets you inspect exactly what each model knew when it chose a tile.
